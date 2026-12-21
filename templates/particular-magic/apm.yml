@@ -1,0 +1,23 @@
+name: <project-name>
+version: 0.1.0
+description: <project-description>
+author: Particular Magic LLC
+targets:
+  - codex
+  - claude
+dependencies:
+  apm:
+    - microsoft/apm/packages/apm-guide/.apm/skills/apm-usage#main
+    - particularmagic/bs-skills/skills/readme
+    - particularmagic/bs-skills/skills/temporary-files
+    - particularmagic/bs-skills/skills/git-preferences
+    - particularmagic/bs-skills/skills/directory-creation
+    - particularmagic/bs-skills/skills/python-preferences
+    - particularmagic/bs-skills/skills/graphviz-contract
+    - particularmagic/bs-skills/skills/over-engineering
+    - particularmagic/bs-skills/skills/cruft-removal
+    - particularmagic/bs-skills/skills/banned-comments
+    - particularmagic/bs-skills/skills/pr-checks
+  mcp: []
+includes: auto
+scripts: {}
